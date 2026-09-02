@@ -1,23 +1,31 @@
 # Excel Data Analysis Project
 
-A practical Excel project demonstrating data preparation, analysis, and reporting using a structured dataset.
+A practical Excel project demonstrating **data cleaning, analysis, and reporting** on a structured dataset.
 
 ## 🎯 Objectives
 
-- Clean and organize raw data
+- Prepare and organize raw data
 - Explore business-oriented metrics
-- Use Excel formulas and analysis features
-- Build a clear analytical output
+- Apply Excel formulas and analytical features
+- Build a clear, reusable analytical workbook
 
-## 🛠️ Technologies
+## 🛠️ Tools
 
 - Microsoft Excel
 - Data Cleaning
 - Data Analysis
+- Excel formulas and reporting
 
-## 📄 Dataset
+## 📁 Repository Contents
 
-- `Excel Project Dataset.xlsx`
+- `Excel Project Dataset.xlsx` — project workbook / dataset
+
+## 💡 Skills Demonstrated
+
+- Data preparation
+- Spreadsheet analysis
+- Business-oriented thinking
+- Analytical reporting
 
 ## 👨‍💻 Author
 
